@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anu-saha545"><img src="https://img.shields.io/badge/LinkedIn-Anu%20Saha-3b82f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
+  <a href="mailto:anusaha545@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
   <a href="https://github.com/AnuSaha545?tab=repositories"><img src="https://img.shields.io/badge/GitHub-AnuSaha545-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/></a>
 </p>
 
@@ -35,10 +35,10 @@ I enjoy building complete applications, from designing backend APIs and database
 
 | Category | Technologies |
 |---|---|
-| **Languages** | Python, Java, JavaScript, TypeScript, SQL |
+| **Languages** | Python, Java, JavaScript, SQL |
 | **Frontend** | React, Vite, HTML, CSS |
 | **Backend** | FastAPI, Spring Boot, REST APIs |
-| **Databases** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Databases** | PostgreSQL, MySQL, Redis |
 | **AI / ML** | LangGraph, RAG, LLM Applications, Prompt Engineering, Multi-Agent Systems |
 | **Data** | Data Pipelines, Data Analytics, SQL |
 | **Tools** | Git, GitHub, Docker, Linux, Postman, VS Code |
