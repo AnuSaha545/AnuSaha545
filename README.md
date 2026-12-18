@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="mailto:anusaha545@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/anu-saha545"><img src="https://img.shields.io/badge/LinkedIn-Anu%20Saha-3b82f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
   <a href="https://github.com/AnuSaha545?tab=repositories"><img src="https://img.shields.io/badge/GitHub-AnuSaha545-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/></a>
 </p>
 
